@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "serial": 2,
-  "issued": "2026-11-21T00:59:08Z",
+  "serial": 3,
+  "issued": "2026-11-22T01:25:44Z",
   "game_builds": [
     {
       "version": "V8.2.3",
@@ -18,6 +18,32 @@
       "license": "MIT",
       "nexus_url": null,
       "versions": [
+        {
+          "version": "0.7.0",
+          "game": {
+            "version": "V8.2.3",
+            "build": "26601774"
+          },
+          "ue4ss": "v3.0.1-1181-g83330635",
+          "dependsOn": [],
+          "contains": [
+            {
+              "id": "nuclearnightmare-community.nucleus",
+              "version": "0.27.0"
+            },
+            {
+              "id": "nuclearnightmare-community.mod-manager",
+              "version": "0.8.0"
+            }
+          ],
+          "url": "https://github.com/NuclearNightmare-Community/base/releases/download/v0.7.0/base-0.7.0.zip",
+          "sha256": "431582a0252238ae5a38658dcf6f58a35157cbc03aba96ff56cc06ea5b436fd7",
+          "size": 10205410,
+          "published": "2026-11-22T01:24:48Z",
+          "installable_after": "2026-11-22T01:24:48Z",
+          "changelog_url": "https://github.com/NuclearNightmare-Community/base/releases/tag/v0.7.0",
+          "attestation": null
+        },
         {
           "version": "0.6.0",
           "game": {
@@ -52,6 +78,23 @@
       "nexus_url": null,
       "versions": [
         {
+          "version": "0.7.0",
+          "for_base": "0.7.0",
+          "game": {
+            "version": "V8.2.3",
+            "build": "26601774"
+          },
+          "ue4ss": "v3.0.1-1181-g83330635",
+          "dependsOn": [],
+          "url": "https://github.com/NuclearNightmare-Community/base/releases/download/v0.7.0/Install-NNMods.exe",
+          "sha256": "a8b65d16aaa7228c19be1327aedf5e25770a39a96f9b31a41ad82fc1f778baee",
+          "size": 10338304,
+          "published": "2026-11-22T01:24:48Z",
+          "installable_after": "2026-11-22T01:24:48Z",
+          "changelog_url": "https://github.com/NuclearNightmare-Community/base/releases/tag/v0.7.0",
+          "attestation": null
+        },
+        {
           "version": "0.6.0",
           "for_base": "0.6.0",
           "game": {
@@ -85,6 +128,23 @@
       "nexus_url": null,
       "versions": [
         {
+          "version": "0.27.0",
+          "scope": "client",
+          "game": {
+            "version": "V8.2.3",
+            "build": "26601774"
+          },
+          "ue4ss": "v3.0.1-1181-g83330635",
+          "dependsOn": [],
+          "url": "https://github.com/NuclearNightmare-Community/nucleus/releases/download/v0.27.0/nucleus-0.27.0.zip",
+          "sha256": "742e7b95a37b14b4d0d4a6a1c94805fc5e29c9287923bc55ef2243326c8a78cf",
+          "size": 1093608,
+          "published": "2026-11-22T01:24:39Z",
+          "installable_after": "2026-11-22T01:24:39Z",
+          "changelog_url": "https://github.com/NuclearNightmare-Community/nucleus/releases/tag/v0.27.0",
+          "attestation": null
+        },
+        {
           "version": "0.22.0",
           "scope": "client",
           "game": {
@@ -107,7 +167,7 @@
       "id": "nuclearnightmare-community.mod-manager",
       "name": "ModManager",
       "displayName": "Mod Manager",
-      "description": "Adds Manage Mods to the title screen: turn mods on or off, change their settings, and restart the game to apply. Browsing and installing from the catalog are coming.",
+      "description": "Adds a way to browse, install, uninstall, and configure mods from within the game.",
       "categories": [
         "tools",
         "ui"
@@ -118,6 +178,28 @@
       "license": "MIT",
       "nexus_url": null,
       "versions": [
+        {
+          "version": "0.8.0",
+          "scope": "client",
+          "game": {
+            "version": "V8.2.3",
+            "build": "26601774"
+          },
+          "ue4ss": "v3.0.1-1181-g83330635",
+          "dependsOn": [
+            {
+              "id": "nuclearnightmare-community.nucleus",
+              "version": ">=0.27.0"
+            }
+          ],
+          "url": "https://github.com/NuclearNightmare-Community/mod-manager/releases/download/v0.8.0/mod-manager-0.8.0.zip",
+          "sha256": "7db2b53d4cbe7b9217c429528577708e6fde930358834c2b1c07e2ed1a29c139",
+          "size": 74199,
+          "published": "2026-11-22T01:24:44Z",
+          "installable_after": "2026-11-22T01:24:44Z",
+          "changelog_url": "https://github.com/NuclearNightmare-Community/mod-manager/releases/tag/v0.8.0",
+          "attestation": null
+        },
         {
           "version": "0.4.0",
           "scope": "client",
