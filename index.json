@@ -1,11 +1,15 @@
 {
   "schema": 2,
-  "serial": 3,
-  "issued": "2026-11-22T01:25:44Z",
+  "serial": 4,
+  "issued": "2026-12-01T02:17:30Z",
   "game_builds": [
     {
       "version": "V8.2.3",
       "build": "26601774"
+    },
+    {
+      "version": "V8.3",
+      "build": "26967657"
     }
   ],
   "packages": [
@@ -18,6 +22,32 @@
       "license": "MIT",
       "nexus_url": null,
       "versions": [
+        {
+          "version": "0.8.0",
+          "game": {
+            "version": "V8.3",
+            "build": "26967657"
+          },
+          "ue4ss": "v3.0.1-1181-g83330635",
+          "dependsOn": [],
+          "contains": [
+            {
+              "id": "nuclearnightmare-community.nucleus",
+              "version": "0.52.3"
+            },
+            {
+              "id": "nuclearnightmare-community.mod-manager",
+              "version": "0.14.1"
+            }
+          ],
+          "url": "https://github.com/NuclearNightmare-Community/base/releases/download/v0.8.0/base-0.8.0.zip",
+          "sha256": "0afb45f3797709352646f5360cf542ab61c550c7f38759d77b2f2cef6ad3b237",
+          "size": 10770658,
+          "published": "2026-12-01T01:10:55Z",
+          "installable_after": "2026-12-01T01:10:55Z",
+          "changelog_url": "https://github.com/NuclearNightmare-Community/base/releases/tag/v0.8.0",
+          "attestation": null
+        },
         {
           "version": "0.7.0",
           "game": {
@@ -78,6 +108,23 @@
       "nexus_url": null,
       "versions": [
         {
+          "version": "0.8.0",
+          "for_base": "0.8.0",
+          "game": {
+            "version": "V8.3",
+            "build": "26967657"
+          },
+          "ue4ss": "v3.0.1-1181-g83330635",
+          "dependsOn": [],
+          "url": "https://github.com/NuclearNightmare-Community/base/releases/download/v0.8.0/Install-NNMods.exe",
+          "sha256": "1f682a4b21b4dda42e39d51425d883a6ee1df89a2d772ba620c1dd65e8fd3ee9",
+          "size": 10920448,
+          "published": "2026-12-01T01:10:55Z",
+          "installable_after": "2026-12-01T01:10:55Z",
+          "changelog_url": "https://github.com/NuclearNightmare-Community/base/releases/tag/v0.8.0",
+          "attestation": null
+        },
+        {
           "version": "0.7.0",
           "for_base": "0.7.0",
           "game": {
@@ -127,6 +174,23 @@
       "license": "MIT",
       "nexus_url": null,
       "versions": [
+        {
+          "version": "0.52.3",
+          "scope": "client",
+          "game": {
+            "version": "V8.3",
+            "build": "26967657"
+          },
+          "ue4ss": "v3.0.1-1181-g83330635",
+          "dependsOn": [],
+          "url": "https://github.com/NuclearNightmare-Community/nucleus/releases/download/v0.52.3/nucleus-0.52.3.zip",
+          "sha256": "ff3c684f643d807e0eabbf17f46096f413966f2b446407bd22292d39800140e8",
+          "size": 1618893,
+          "published": "2026-12-01T01:10:30Z",
+          "installable_after": "2026-12-01T01:10:30Z",
+          "changelog_url": "https://github.com/NuclearNightmare-Community/nucleus/releases/tag/v0.52.3",
+          "attestation": null
+        },
         {
           "version": "0.27.0",
           "scope": "client",
@@ -178,6 +242,28 @@
       "license": "MIT",
       "nexus_url": null,
       "versions": [
+        {
+          "version": "0.14.1",
+          "scope": "client",
+          "game": {
+            "version": "V8.3",
+            "build": "26967657"
+          },
+          "ue4ss": "v3.0.1-1181-g83330635",
+          "dependsOn": [
+            {
+              "id": "nuclearnightmare-community.nucleus",
+              "version": ">=0.52.3"
+            }
+          ],
+          "url": "https://github.com/NuclearNightmare-Community/mod-manager/releases/download/v0.14.1/mod-manager-0.14.1.zip",
+          "sha256": "b6b2c4584811de248371304eb0ca35dd663e7384ac54f1d9f909cf61b499a32b",
+          "size": 108567,
+          "published": "2026-12-01T01:10:38Z",
+          "installable_after": "2026-12-01T01:10:38Z",
+          "changelog_url": "https://github.com/NuclearNightmare-Community/mod-manager/releases/tag/v0.14.1",
+          "attestation": null
+        },
         {
           "version": "0.8.0",
           "scope": "client",
@@ -240,6 +326,28 @@
       "nexus_url": null,
       "versions": [
         {
+          "version": "0.3.2",
+          "scope": "client",
+          "game": {
+            "version": "V8.3",
+            "build": "26967657"
+          },
+          "ue4ss": "v3.0.1-1181-g83330635",
+          "dependsOn": [
+            {
+              "id": "nuclearnightmare-community.nucleus",
+              "version": ">=0.9.0"
+            }
+          ],
+          "url": "https://github.com/NuclearNightmare-Community/hud-clock/releases/download/v0.3.2/hud-clock-0.3.2.zip",
+          "sha256": "351063ec332a13096ef0705ca0f5e2703494ab60482926fbf0898382a2e9aca4",
+          "size": 8619,
+          "published": "2026-12-01T01:10:44Z",
+          "installable_after": "2026-12-01T01:10:44Z",
+          "changelog_url": "https://github.com/NuclearNightmare-Community/hud-clock/releases/tag/v0.3.2",
+          "attestation": null
+        },
+        {
           "version": "0.3.0",
           "scope": "client",
           "game": {
@@ -267,7 +375,7 @@
       "id": "nuclearnightmare-community.waypoints",
       "name": "Waypoints",
       "displayName": "Map Waypoints+",
-      "description": "Adds \"Mark all\" and \"Clear all\" buttons to the map to immediately mark and clear waypoints.",
+      "description": "Adds \"MARK ALL\" and \"CLEAR ALL\" buttons to the map to immediately mark and clear waypoints.",
       "categories": [
         "qol",
         "ui"
@@ -278,6 +386,28 @@
       "license": "MIT",
       "nexus_url": null,
       "versions": [
+        {
+          "version": "0.3.3",
+          "scope": "client",
+          "game": {
+            "version": "V8.3",
+            "build": "26967657"
+          },
+          "ue4ss": "v3.0.1-1181-g83330635",
+          "dependsOn": [
+            {
+              "id": "nuclearnightmare-community.nucleus",
+              "version": ">=0.9.0"
+            }
+          ],
+          "url": "https://github.com/NuclearNightmare-Community/waypoints/releases/download/v0.3.3/waypoints-0.3.3.zip",
+          "sha256": "576f2fb659b7c79eeccc5072bed1bb48d1012e187938afdb3383947807b6a7ce",
+          "size": 21278,
+          "published": "2026-12-01T01:10:45Z",
+          "installable_after": "2026-12-01T01:10:45Z",
+          "changelog_url": "https://github.com/NuclearNightmare-Community/waypoints/releases/tag/v0.3.3",
+          "attestation": null
+        },
         {
           "version": "0.3.1",
           "scope": "client",
@@ -318,6 +448,23 @@
       "nexus_url": null,
       "versions": [
         {
+          "version": "0.2.2",
+          "scope": "client",
+          "game": {
+            "version": "V8.3",
+            "build": "26967657"
+          },
+          "ue4ss": "v3.0.1-1181-g83330635",
+          "dependsOn": [],
+          "url": "https://github.com/NuclearNightmare-Community/whistle-mute/releases/download/v0.2.2/whistle-mute-0.2.2.zip",
+          "sha256": "77d1b1e1346b0d9d83862fcf892985df9c96c90c66d418cc8dc9b923df0acbd2",
+          "size": 4142,
+          "published": "2026-12-01T01:10:47Z",
+          "installable_after": "2026-12-01T01:10:47Z",
+          "changelog_url": "https://github.com/NuclearNightmare-Community/whistle-mute/releases/tag/v0.2.2",
+          "attestation": null
+        },
+        {
           "version": "0.2.1",
           "scope": "client",
           "game": {
@@ -332,6 +479,78 @@
           "published": "2026-11-21T00:49:29Z",
           "installable_after": "2026-11-21T00:49:29Z",
           "changelog_url": "https://github.com/NuclearNightmare-Community/whistle-mute/releases/tag/v0.2.1",
+          "attestation": null
+        }
+      ]
+    },
+    {
+      "id": "nuclearnightmare-community.custom-game-settings",
+      "name": "CustomGameSettings",
+      "displayName": "Custom Game Settings",
+      "description": "Separate difficulty options.",
+      "categories": [
+        "gameplay"
+      ],
+      "kind": "mod",
+      "publisher": "NuclearNightmare-Community",
+      "repo": "NuclearNightmare-Community/custom-game-settings",
+      "license": "MIT",
+      "nexus_url": null,
+      "versions": [
+        {
+          "version": "0.5.4",
+          "scope": "host-plus",
+          "game": {
+            "version": "V8.3",
+            "build": "26967657"
+          },
+          "ue4ss": "v3.0.1-1181-g83330635",
+          "dependsOn": [
+            {
+              "id": "nuclearnightmare-community.nucleus",
+              "version": "^0.52.0"
+            }
+          ],
+          "url": "https://github.com/NuclearNightmare-Community/custom-game-settings/releases/download/v0.5.4/custom-game-settings-0.5.4.zip",
+          "sha256": "fb666a481ca75c47ec4bc3f64f8a1f089534b9d68654e5bc83b9a537f10d84b8",
+          "size": 78695,
+          "published": "2026-12-01T01:10:41Z",
+          "installable_after": "2026-12-01T01:10:41Z",
+          "changelog_url": "https://github.com/NuclearNightmare-Community/custom-game-settings/releases/tag/v0.5.4",
+          "attestation": null
+        }
+      ]
+    },
+    {
+      "id": "nuclearnightmare-community.volume-memory",
+      "name": "VolumeMemory",
+      "displayName": "Volume Memory",
+      "description": "Remembers the voice volume you set for each player and puts it back every session and every map.",
+      "categories": [
+        "audio",
+        "qol"
+      ],
+      "kind": "mod",
+      "publisher": "NuclearNightmare-Community",
+      "repo": "NuclearNightmare-Community/volume-memory",
+      "license": "MIT",
+      "nexus_url": null,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "scope": "client",
+          "game": {
+            "version": "V8.3",
+            "build": "26967657"
+          },
+          "ue4ss": "v3.0.1-1181-g83330635",
+          "dependsOn": [],
+          "url": "https://github.com/NuclearNightmare-Community/volume-memory/releases/download/v0.1.0/volume-memory-0.1.0.zip",
+          "sha256": "b3bc4f094a37609b3f7ad53a2d13c942533658830af1d636d773fb19e880f01f",
+          "size": 15807,
+          "published": "2026-12-01T01:10:49Z",
+          "installable_after": "2026-12-01T01:10:49Z",
+          "changelog_url": "https://github.com/NuclearNightmare-Community/volume-memory/releases/tag/v0.1.0",
           "attestation": null
         }
       ]
