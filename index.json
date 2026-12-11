@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "serial": 5,
-  "issued": "2026-12-10T22:24:00Z",
+  "serial": 6,
+  "issued": "2026-12-11T01:46:54Z",
   "game_builds": [
     {
       "version": "V8.2.3",
@@ -14,6 +14,10 @@
     {
       "version": "V8.3.5",
       "build": "27253792"
+    },
+    {
+      "version": "V8.3.6",
+      "build": "27286658"
     }
   ],
   "packages": [
@@ -762,6 +766,29 @@
       "license": "All rights reserved",
       "nexus_url": null,
       "versions": [
+        {
+          "version": "0.1.1",
+          "scope": "both",
+          "game": {
+            "version": "V8.3.6",
+            "build": "27286658",
+            "unverified": "allow"
+          },
+          "ue4ss": "v3.0.1-1181-g83330635",
+          "dependsOn": [
+            {
+              "id": "nuclearnightmare-community.nucleus",
+              "version": "^0.53.0"
+            }
+          ],
+          "url": "https://github.com/NuclearNightmare-Community/bunker/releases/download/v0.1.1/bunker-0.1.1.zip",
+          "sha256": "2a8d525fe39911fd00b8510e597e8e89976e9316308fe0c007e2e4692c3a9cb7",
+          "size": 840143,
+          "published": "2026-12-11T01:21:39Z",
+          "installable_after": "2026-12-11T01:21:39Z",
+          "changelog_url": "https://github.com/NuclearNightmare-Community/bunker/releases/tag/v0.1.1",
+          "attestation": null
+        },
         {
           "version": "0.1.0",
           "scope": "both",
